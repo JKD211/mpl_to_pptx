@@ -1,0 +1,13 @@
+[build-system]
+requires = ["setuptools"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mpl_to_pptx"
+version = "0.1.0"
+description = "Export Matplotlib figures to PowerPoint with vector graphics and theme-inherited text."
+requires-python = ">=3.8"
+dependencies = ["matplotlib", "python-pptx", "numpy"]
+
+[tool.setuptools]
+py-modules = ["mpl_to_pptx"]
